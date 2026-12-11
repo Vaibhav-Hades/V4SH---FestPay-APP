@@ -891,6 +891,7 @@ fun ProfileScreen(navController: NavHostController, paymentViewModel: PaymentVie
                             }
                             Column {
                                 Text("V4SH Fintech Interface", style = MaterialTheme.typography.labelLarge.copy(color = PrimaryBurgundy, fontWeight = FontWeight.Bold))
+                                Text("Version " + (runCatching { LocalContext.current.packageManager.getPackageInfo(LocalContext.current.packageName, 0).versionName }.getOrNull() ?: "?"), style = MaterialTheme.typography.bodySmall.copy(color = SecondaryUmber))
                                 Text("Payment confirmation unavailable", style = MaterialTheme.typography.bodySmall.copy(color = SecondaryUmber))
                             }
                         }

@@ -6,7 +6,7 @@ A modern interface for *99#.
 
 **[Download the latest V4SH APK](https://github.com/Vaibhav-Hades/V4SH---FestPay-APP/releases/latest)**
 
-1. Open the link on your Android phone and download `app-release.apk` from the newest release.
+1. Open the link on your Android phone and download the `V4SH-<version>.apk` file from the newest release. If your Downloads folder already holds an older V4SH file (for example `app-release.apk`), delete it first, so the old one is not installed by mistake. After installing, Profile shows the version number.
 2. Allow installs from your browser or file manager when Android asks, then install.
 3. Open V4SH, grant Phone permission, and switch V4SH on in Android Accessibility settings before a payment.
 
